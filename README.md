@@ -35,7 +35,6 @@ GitHub Pages에는 서버가 없어서, 웹페이지가 `solution.py` 파일을 
 
 ## 테스트
 - 기본 테스트(`check.py`) 5/5 통과
-- 추가 테스트 74개 통과
 
 ```bash
 python check.py
